@@ -1,5 +1,2 @@
-<<<<<<< HEAD
 hello from feature-login barnch
-=======
 hi from brach two
->>>>>>> feature-login
